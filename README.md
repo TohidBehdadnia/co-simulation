@@ -14,6 +14,25 @@ This README specifies the setup and commands to reproduce the results presented 
 
 <sup>†</sup> These authors contributed equally to this work and share first authorship.
 
+## How to cite us
+
+If you use this testbed in your research, please cite the accompanying paper.
+
+```bibtex
+@article{BEHDADNIA2026100911,
+  title = {Edge-ready anomaly detection using cyber–physical consistency assessment in power systems: A co-simulation-based approach},
+  journal = {International Journal of Critical Infrastructure Protection},
+  volume = {55},
+  pages = {100911},
+  year = {2026},
+  issn = {1874-5482},
+  doi = {https://doi.org/10.1016/j.ijcip.2026.100911},
+  url = {https://www.sciencedirect.com/science/article/pii/S1874548226000831},
+  author = {Tohid Behdadnia and Davide Savarro and Roberta Terruggia and Geert Deconinck},
+  keywords = {Cyber–physical power systems, Anomaly detection, Edge inference, Co-simulation, IEC 60870-5-104}
+}
+```
+
 ## Testbed structure and organization
 
 The code is organized into several Python scripts, each responsible for different aspects of the simulation, data processing, and plotting. 
